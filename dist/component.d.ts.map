@@ -1,0 +1,1 @@
+{"version":3,"file":"component.d.ts","sourceRoot":"","sources":["../src/component.ts"],"names":[],"mappings":"AAAA,OAAO,EACL,SAAS,EAKT,WAAW,EAEZ,MAAM,gBAAgB,CAAC;AACxB,OAAO,EAAC,aAAa,EAAC,MAAM,8BAA8B,CAAC;AAW3D,qBAGa,YAAa,YAAW,SAAS;IAK1C,OAAO,CAAC,GAAG;IAJb,WAAW,2BAAmB;gBAIpB,GAAG,EAAE,WAAW;CA6B3B"}

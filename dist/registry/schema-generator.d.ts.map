@@ -1,0 +1,1 @@
+{"version":3,"file":"schema-generator.d.ts","sourceRoot":"","sources":["../../src/registry/schema-generator.ts"],"names":[],"mappings":"AAEA,OAAO,EAAC,UAAU,EAAC,MAAM,mBAAmB,CAAC;AAE7C,qBACa,eAAe;IAC1B;;;;;;;;;OASG;IACH,iBAAiB,CAAC,eAAe,EAAE,QAAQ,EAAE,UAAU,EAAE,MAAM,GAAG,UAAU;IA8C5E,yEAAyE;IACzE,OAAO,CAAC,UAAU;IAOlB,mFAAmF;IACnF,OAAO,CAAC,aAAa;CAUtB"}

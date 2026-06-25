@@ -1,0 +1,26 @@
+{
+  "name": "@malek0512/loopback4-mcp",
+  "version": "1.0.0",
+  "description": "MCP (Model Context Protocol) component for LoopBack 4 — exposes your controllers as AI-callable tools via JSON-RPC 2.0 + SSE",
+  "keywords": ["loopback", "loopback4", "mcp", "model-context-protocol", "ai", "llm", "tools"],
+  "license": "MIT",
+  "author": "malek0512",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist", "src"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "@loopback/core": ">=4.0.0",
+    "@loopback/rest": ">=12.0.0",
+    "@loopback/openapi-v3": ">=9.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@loopback/core": "^6.1.7",
+    "@loopback/rest": "^14.0.10",
+    "@loopback/openapi-v3": "^10.0.10"
+  }
+}
